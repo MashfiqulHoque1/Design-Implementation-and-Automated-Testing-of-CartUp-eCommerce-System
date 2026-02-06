@@ -1,0 +1,14 @@
+{
+  "name": "cartup-automation",
+  "version": "1.0.0",
+  "description": "Automation tests for Cartup eCommerce website",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^20.0.0"
+  }
+}

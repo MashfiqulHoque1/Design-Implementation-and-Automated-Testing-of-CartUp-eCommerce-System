@@ -1,0 +1,405 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link " Cartup" [ref=e4] [cursor=pointer]:
+        - /url: index.php
+        - generic [ref=e5]: 
+        - text: Cartup
+      - text: 
+      - generic [ref=e6]:
+        - list [ref=e7]:
+          - listitem [ref=e8]:
+            - link "Home" [ref=e9] [cursor=pointer]:
+              - /url: index.php
+          - listitem [ref=e10]:
+            - link "Shop" [ref=e11] [cursor=pointer]:
+              - /url: shop.php
+          - listitem [ref=e12]:
+            - link "Categories" [ref=e13] [cursor=pointer]:
+              - /url: categories.php
+          - listitem [ref=e14]:
+            - link "Contact" [ref=e15] [cursor=pointer]:
+              - /url: contact.php
+        - list [ref=e16]:
+          - listitem [ref=e17]:
+            - generic [ref=e18]:
+              - searchbox "Search" [ref=e19]
+              - button "" [ref=e20] [cursor=pointer]:
+                - generic [ref=e21]: 
+          - listitem [ref=e22]:
+            - button " Account" [ref=e23] [cursor=pointer]:
+              - generic [ref=e24]: 
+              - text: Account
+            - text:    
+          - listitem [ref=e25]:
+            - link "" [ref=e26] [cursor=pointer]:
+              - /url: cart.php
+              - generic [ref=e27]: 
+  - generic [ref=e30]:
+    - generic [ref=e31]:
+      - heading "Manage Products" [level=1] [ref=e32]
+      - paragraph [ref=e33]: View, edit, and manage your product inventory
+    - link "+ Add New Product" [ref=e35] [cursor=pointer]:
+      - /url: add_product.php
+      - generic [ref=e36]: +
+      - text: Add New Product
+  - generic [ref=e39]:
+    - generic [ref=e42]:
+      - heading "Navigation" [level=6] [ref=e43]
+      - navigation [ref=e44]:
+        - link " Dashboard" [ref=e45] [cursor=pointer]:
+          - /url: index.php
+          - generic [ref=e46]: 
+          - text: Dashboard
+        - link " Products" [ref=e47] [cursor=pointer]:
+          - /url: products.php
+          - generic [ref=e48]: 
+          - text: Products
+        - link " Categories" [ref=e49] [cursor=pointer]:
+          - /url: categories.php
+          - generic [ref=e50]: 
+          - text: Categories
+        - link " Orders" [ref=e51] [cursor=pointer]:
+          - /url: orders.php
+          - generic [ref=e52]: 
+          - text: Orders
+        - link " Users" [ref=e53] [cursor=pointer]:
+          - /url: users.php
+          - generic [ref=e54]: 
+          - text: Users
+        - link " View Website" [ref=e55] [cursor=pointer]:
+          - /url: ../index.php
+          - generic [ref=e56]: 
+          - text: View Website
+        - link " Logout" [ref=e57] [cursor=pointer]:
+          - /url: ../logout.php
+          - generic [ref=e58]: 
+          - text: Logout
+    - generic [ref=e59]:
+      - generic [ref=e62]:
+        - generic [ref=e63]:
+          - generic [ref=e64]: Search Products
+          - textbox "Search by name or description..." [ref=e65]
+        - generic [ref=e66]:
+          - generic [ref=e67]: Category
+          - combobox [ref=e68]:
+            - option "All Categories" [selected]
+            - option "Books"
+            - option "Clothing"
+            - option "Electronics"
+            - option "Fashion Accessories"
+            - option "Home & Garden"
+            - option "Sports"
+            - option "Stationary"
+            - option "Test Category 1769971744222"
+            - option "Test Category 1769972720347"
+            - option "Test Category 1770081238231"
+            - option "Test Category 1770081691943"
+            - option "Test Category 1770082104418"
+            - option "Test Category 1770213204241"
+            - option "Test Category 1770261751499"
+            - option "Test Category 1770356018078"
+            - option "Test Category 1770356454561"
+            - option "Test Category 1770356560563"
+            - option "Toys"
+        - button " Search" [ref=e70] [cursor=pointer]:
+          - generic [ref=e71]: 
+          - text: Search
+        - link " Clear" [ref=e73] [cursor=pointer]:
+          - /url: products.php
+          - generic [ref=e74]: 
+          - text: Clear
+      - generic [ref=e75]:
+        - table [ref=e77]:
+          - rowgroup [ref=e78]:
+            - row "Image Product Name Category Price Stock Status Created Actions" [ref=e79]:
+              - columnheader "Image" [ref=e80]
+              - columnheader "Product Name" [ref=e81]
+              - columnheader "Category" [ref=e82]
+              - columnheader "Price" [ref=e83]
+              - columnheader "Stock" [ref=e84]
+              - columnheader "Status" [ref=e85]
+              - columnheader "Created" [ref=e86]
+              - columnheader "Actions" [ref=e87]
+          - rowgroup [ref=e88]:
+            - row "Test Product 1770356526686 Test Product 1770356526686 This is an automated test product... Electronics $99.99 9 units In Stock Feb 6, 2026" [ref=e89]:
+              - cell "Test Product 1770356526686" [ref=e90]:
+                - img "Test Product 1770356526686" [ref=e91]
+              - cell "Test Product 1770356526686 This is an automated test product..." [ref=e92]:
+                - heading "Test Product 1770356526686" [level=6] [ref=e93]
+                - text: This is an automated test product...
+              - cell "Electronics" [ref=e94]:
+                - generic [ref=e95]: Electronics
+              - cell "$99.99" [ref=e96]
+              - cell "9 units" [ref=e97]:
+                - generic [ref=e98]: 9 units
+              - cell "In Stock" [ref=e99]:
+                - generic [ref=e100]: In Stock
+              - cell "Feb 6, 2026" [ref=e101]
+              - cell [ref=e102]:
+                - group [ref=e103]:
+                  - button "" [ref=e104] [cursor=pointer]:
+                    - generic [ref=e105]: 
+                  - button "" [ref=e106] [cursor=pointer]:
+                    - generic [ref=e107]: 
+            - row "Test Product 1770356431594 Test Product 1770356431594 This is an automated test product... Electronics $99.99 7 units In Stock Feb 6, 2026" [ref=e108]:
+              - cell "Test Product 1770356431594" [ref=e109]:
+                - img "Test Product 1770356431594" [ref=e110]
+              - cell "Test Product 1770356431594 This is an automated test product..." [ref=e111]:
+                - heading "Test Product 1770356431594" [level=6] [ref=e112]
+                - text: This is an automated test product...
+              - cell "Electronics" [ref=e113]:
+                - generic [ref=e114]: Electronics
+              - cell "$99.99" [ref=e115]
+              - cell "7 units" [ref=e116]:
+                - generic [ref=e117]: 7 units
+              - cell "In Stock" [ref=e118]:
+                - generic [ref=e119]: In Stock
+              - cell "Feb 6, 2026" [ref=e120]
+              - cell [ref=e121]:
+                - group [ref=e122]:
+                  - button "" [ref=e123] [cursor=pointer]:
+                    - generic [ref=e124]: 
+                  - button "" [ref=e125] [cursor=pointer]:
+                    - generic [ref=e126]: 
+            - row "Test Product 1770355993056 Test Product 1770355993056 This is an automated test product... Electronics $99.99 7 units In Stock Feb 6, 2026" [ref=e127]:
+              - cell "Test Product 1770355993056" [ref=e128]:
+                - img "Test Product 1770355993056" [ref=e129]
+              - cell "Test Product 1770355993056 This is an automated test product..." [ref=e130]:
+                - heading "Test Product 1770355993056" [level=6] [ref=e131]
+                - text: This is an automated test product...
+              - cell "Electronics" [ref=e132]:
+                - generic [ref=e133]: Electronics
+              - cell "$99.99" [ref=e134]
+              - cell "7 units" [ref=e135]:
+                - generic [ref=e136]: 7 units
+              - cell "In Stock" [ref=e137]:
+                - generic [ref=e138]: In Stock
+              - cell "Feb 6, 2026" [ref=e139]
+              - cell [ref=e140]:
+                - group [ref=e141]:
+                  - button "" [ref=e142] [cursor=pointer]:
+                    - generic [ref=e143]: 
+                  - button "" [ref=e144] [cursor=pointer]:
+                    - generic [ref=e145]: 
+            - row "Test Product 1770261715673 Test Product 1770261715673 This is an automated test product... Electronics $99.99 7 units In Stock Feb 5, 2026" [ref=e146]:
+              - cell "Test Product 1770261715673" [ref=e147]:
+                - img "Test Product 1770261715673" [ref=e148]
+              - cell "Test Product 1770261715673 This is an automated test product..." [ref=e149]:
+                - heading "Test Product 1770261715673" [level=6] [ref=e150]
+                - text: This is an automated test product...
+              - cell "Electronics" [ref=e151]:
+                - generic [ref=e152]: Electronics
+              - cell "$99.99" [ref=e153]
+              - cell "7 units" [ref=e154]:
+                - generic [ref=e155]: 7 units
+              - cell "In Stock" [ref=e156]:
+                - generic [ref=e157]: In Stock
+              - cell "Feb 5, 2026" [ref=e158]
+              - cell [ref=e159]:
+                - group [ref=e160]:
+                  - button "" [ref=e161] [cursor=pointer]:
+                    - generic [ref=e162]: 
+                  - button "" [ref=e163] [cursor=pointer]:
+                    - generic [ref=e164]: 
+            - row "Test Product 1770213152231 Test Product 1770213152231 This is an automated test product... Electronics $99.99 7 units In Stock Feb 4, 2026" [ref=e165]:
+              - cell "Test Product 1770213152231" [ref=e166]:
+                - img "Test Product 1770213152231" [ref=e167]
+              - cell "Test Product 1770213152231 This is an automated test product..." [ref=e168]:
+                - heading "Test Product 1770213152231" [level=6] [ref=e169]
+                - text: This is an automated test product...
+              - cell "Electronics" [ref=e170]:
+                - generic [ref=e171]: Electronics
+              - cell "$99.99" [ref=e172]
+              - cell "7 units" [ref=e173]:
+                - generic [ref=e174]: 7 units
+              - cell "In Stock" [ref=e175]:
+                - generic [ref=e176]: In Stock
+              - cell "Feb 4, 2026" [ref=e177]
+              - cell [ref=e178]:
+                - group [ref=e179]:
+                  - button "" [ref=e180] [cursor=pointer]:
+                    - generic [ref=e181]: 
+                  - button "" [ref=e182] [cursor=pointer]:
+                    - generic [ref=e183]: 
+            - row "Test Product 1770082069586 Test Product 1770082069586 This is an automated test product... Electronics $99.99 7 units In Stock Feb 3, 2026" [ref=e184]:
+              - cell "Test Product 1770082069586" [ref=e185]:
+                - img "Test Product 1770082069586" [ref=e186]
+              - cell "Test Product 1770082069586 This is an automated test product..." [ref=e187]:
+                - heading "Test Product 1770082069586" [level=6] [ref=e188]
+                - text: This is an automated test product...
+              - cell "Electronics" [ref=e189]:
+                - generic [ref=e190]: Electronics
+              - cell "$99.99" [ref=e191]
+              - cell "7 units" [ref=e192]:
+                - generic [ref=e193]: 7 units
+              - cell "In Stock" [ref=e194]:
+                - generic [ref=e195]: In Stock
+              - cell "Feb 3, 2026" [ref=e196]
+              - cell [ref=e197]:
+                - group [ref=e198]:
+                  - button "" [ref=e199] [cursor=pointer]:
+                    - generic [ref=e200]: 
+                  - button "" [ref=e201] [cursor=pointer]:
+                    - generic [ref=e202]: 
+            - row "Test Product 1770081656055 Test Product 1770081656055 This is an automated test product... Electronics $99.99 7 units In Stock Feb 3, 2026" [ref=e203]:
+              - cell "Test Product 1770081656055" [ref=e204]:
+                - img "Test Product 1770081656055" [ref=e205]
+              - cell "Test Product 1770081656055 This is an automated test product..." [ref=e206]:
+                - heading "Test Product 1770081656055" [level=6] [ref=e207]
+                - text: This is an automated test product...
+              - cell "Electronics" [ref=e208]:
+                - generic [ref=e209]: Electronics
+              - cell "$99.99" [ref=e210]
+              - cell "7 units" [ref=e211]:
+                - generic [ref=e212]: 7 units
+              - cell "In Stock" [ref=e213]:
+                - generic [ref=e214]: In Stock
+              - cell "Feb 3, 2026" [ref=e215]
+              - cell [ref=e216]:
+                - group [ref=e217]:
+                  - button "" [ref=e218] [cursor=pointer]:
+                    - generic [ref=e219]: 
+                  - button "" [ref=e220] [cursor=pointer]:
+                    - generic [ref=e221]: 
+            - row "Test Product 1770081199271 Test Product 1770081199271 This is an automated test product... Electronics $99.99 7 units In Stock Feb 3, 2026" [ref=e222]:
+              - cell "Test Product 1770081199271" [ref=e223]:
+                - img "Test Product 1770081199271" [ref=e224]
+              - cell "Test Product 1770081199271 This is an automated test product..." [ref=e225]:
+                - heading "Test Product 1770081199271" [level=6] [ref=e226]
+                - text: This is an automated test product...
+              - cell "Electronics" [ref=e227]:
+                - generic [ref=e228]: Electronics
+              - cell "$99.99" [ref=e229]
+              - cell "7 units" [ref=e230]:
+                - generic [ref=e231]: 7 units
+              - cell "In Stock" [ref=e232]:
+                - generic [ref=e233]: In Stock
+              - cell "Feb 3, 2026" [ref=e234]
+              - cell [ref=e235]:
+                - group [ref=e236]:
+                  - button "" [ref=e237] [cursor=pointer]:
+                    - generic [ref=e238]: 
+                  - button "" [ref=e239] [cursor=pointer]:
+                    - generic [ref=e240]: 
+            - row "Test Product 1769972682781 Test Product 1769972682781 This is an automated test product... Electronics $99.99 7 units In Stock Feb 2, 2026" [ref=e241]:
+              - cell "Test Product 1769972682781" [ref=e242]:
+                - img "Test Product 1769972682781" [ref=e243]
+              - cell "Test Product 1769972682781 This is an automated test product..." [ref=e244]:
+                - heading "Test Product 1769972682781" [level=6] [ref=e245]
+                - text: This is an automated test product...
+              - cell "Electronics" [ref=e246]:
+                - generic [ref=e247]: Electronics
+              - cell "$99.99" [ref=e248]
+              - cell "7 units" [ref=e249]:
+                - generic [ref=e250]: 7 units
+              - cell "In Stock" [ref=e251]:
+                - generic [ref=e252]: In Stock
+              - cell "Feb 2, 2026" [ref=e253]
+              - cell [ref=e254]:
+                - group [ref=e255]:
+                  - button "" [ref=e256] [cursor=pointer]:
+                    - generic [ref=e257]: 
+                  - button "" [ref=e258] [cursor=pointer]:
+                    - generic [ref=e259]: 
+            - row "Test Product 1769971697611 Test Product 1769971697611 This is an automated test product... Electronics $99.99 7 units In Stock Feb 2, 2026" [ref=e260]:
+              - cell "Test Product 1769971697611" [ref=e261]:
+                - img "Test Product 1769971697611" [ref=e262]
+              - cell "Test Product 1769971697611 This is an automated test product..." [ref=e263]:
+                - heading "Test Product 1769971697611" [level=6] [ref=e264]
+                - text: This is an automated test product...
+              - cell "Electronics" [ref=e265]:
+                - generic [ref=e266]: Electronics
+              - cell "$99.99" [ref=e267]
+              - cell "7 units" [ref=e268]:
+                - generic [ref=e269]: 7 units
+              - cell "In Stock" [ref=e270]:
+                - generic [ref=e271]: In Stock
+              - cell "Feb 2, 2026" [ref=e272]
+              - cell [ref=e273]:
+                - group [ref=e274]:
+                  - button "" [ref=e275] [cursor=pointer]:
+                    - generic [ref=e276]: 
+                  - button "" [ref=e277] [cursor=pointer]:
+                    - generic [ref=e278]: 
+        - navigation "Products pagination" [ref=e279]:
+          - list [ref=e280]:
+            - listitem [ref=e281]:
+              - link "1" [ref=e282] [cursor=pointer]:
+                - /url: "?page=1"
+            - listitem [ref=e283]:
+              - link "2" [ref=e284] [cursor=pointer]:
+                - /url: "?page=2"
+            - listitem [ref=e285]:
+              - link "3" [ref=e286] [cursor=pointer]:
+                - /url: "?page=3"
+            - listitem [ref=e287]:
+              - link "" [ref=e288] [cursor=pointer]:
+                - /url: "?page=2"
+                - generic [ref=e289]: 
+  - contentinfo [ref=e290]:
+    - generic [ref=e291]:
+      - generic [ref=e292]:
+        - generic [ref=e293]:
+          - heading " Cartup" [level=5] [ref=e294]:
+            - generic [ref=e295]: 
+            - text: Cartup
+          - paragraph [ref=e296]: Your trusted online shopping destination for quality products at great prices.
+          - generic [ref=e297]:
+            - link "" [ref=e298] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e299]: 
+            - link "" [ref=e300] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e301]: 
+            - link "" [ref=e302] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e303]: 
+            - link "" [ref=e304] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e305]: 
+        - generic [ref=e306]:
+          - heading "Quick Links" [level=6] [ref=e307]
+          - list [ref=e308]:
+            - listitem [ref=e309]:
+              - link "Home" [ref=e310] [cursor=pointer]:
+                - /url: index.php
+            - listitem [ref=e311]:
+              - link "Shop" [ref=e312] [cursor=pointer]:
+                - /url: shop.php
+            - listitem [ref=e313]:
+              - link "Categories" [ref=e314] [cursor=pointer]:
+                - /url: categories.php
+            - listitem [ref=e315]:
+              - link "Contact" [ref=e316] [cursor=pointer]:
+                - /url: contact.php
+        - generic [ref=e317]:
+          - heading "Customer Service" [level=6] [ref=e318]
+          - list [ref=e319]:
+            - listitem [ref=e320]:
+              - link "About Us" [ref=e321] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e322]:
+              - link "Privacy Policy" [ref=e323] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e324]:
+              - link "Terms of Service" [ref=e325] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e326]:
+              - link "FAQ" [ref=e327] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e328]:
+          - heading "Newsletter" [level=6] [ref=e329]
+          - paragraph [ref=e330]: Subscribe to get special offers and updates
+          - generic [ref=e331]:
+            - textbox "Your email" [ref=e332]
+            - button "Subscribe" [ref=e333] [cursor=pointer]
+      - separator [ref=e334]
+      - paragraph [ref=e336]:
+        - text: © 2024 Cartup. All rights reserved. Made with
+        - generic [ref=e337]: 
+        - text: by Cartup Team
+```
